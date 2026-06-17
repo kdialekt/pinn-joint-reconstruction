@@ -104,5 +104,4 @@ When anchored to a high H0, the network recovers a suppressed fσ8, consistent w
 ## Reference
 
 The main methodological comparison is:
-
-Kazantzidis & Perivolaropoulos (2022), *Constraining power of cosmological observables: blind redshift spots and optimal cosmological parameter extractors*, JCAP 02 (2022) 023, [arXiv:2111.11462](https://arxiv.org/abs/2111.11462)
+Dialektopoulos, Levi Said, Mifsud, Sultana, Zarb Adami (2022), *Neural network reconstruction of late-time cosmology and null tests*, JCAP 02 (2022) 023, [arXiv:2111.11462](https://arxiv.org/abs/2111.11462)
