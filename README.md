@@ -3,7 +3,7 @@
 Code accompanying the paper:
 
 > *Joint model-independent reconstruction of H(z) and fσ8(z) via a physics-informed neural network*
-> K. Dialektakis, submitted to JCAP (2026)
+> K. Dialektopoulos, submitted to JCAP (2026)
 
 ## What this does
 
