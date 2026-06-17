@@ -1,0 +1,40 @@
+data:
+  hz_file: "data/hz_data.txt"
+  fs8_file: "data/fsigma8_data.txt"
+  h0_prior: null          # options: null, "R20", "TRGB"
+
+model:
+  width: 512
+  backbone_layers: 3
+  activation: "elu"
+
+physics:
+  omega_m0: 0.3
+  sigma8_0: 0.8
+  h0_fiducial: 70.0
+  n_collocation: 1000
+  lambda_physics: 0.1
+  z_min: 0.0
+  z_max: 2.5
+
+training:
+  n_epochs: 50000
+  lr: 1.0e-3
+  lr_patience: 500
+  lr_factor: 0.5
+  batch_size: null        # null = full dataset (small data regime)
+  log_every: 1000
+
+ensemble:
+  n_members: 100
+  base_seed: 42
+  n_workers: 4
+
+output:
+  results_dir: "results"
+  save_every: 5000        # save checkpoint every N epochs
+
+evaluation:
+  z_grid_min: 0.0
+  z_grid_max: 2.5
+  z_grid_n: 500
